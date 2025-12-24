@@ -1,9 +1,3 @@
-#CS 1026A Fal#CS 1026A Fall 2025
-#Assignment X: Wordle Game
-#Created by: Sahasra Chityala
-#Student ID: schitya
-#Student Number: 25152858
-#File created: October 19th 2025
 
 # This file is a Wordle like word game where users will have to guess a word in 6 attempts.
 # After each guess the system will return either ^, *, or ! which will indicate if
